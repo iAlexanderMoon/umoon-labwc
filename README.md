@@ -2,6 +2,16 @@
 * A custom Fedora Atomic image designed for me.
 * From UBlue base-main:43
 
+
+# Universal Blue Update: base-main
+* As of December 2026: Universal blue doesn't produce or update base-main images
+* univeral blue images are based on : quay.io/fedora-remix-atomic-desktops-preview
+  * base: quay.io/fedora/fedora-bootc
+  * sway: quay.io/fedora-remix-atomic-desktops-preview/sway
+  * cosmic: podman pull quay.io/fedora-remix-atomic-desktops-preview/cosmic
+*  umoon-labwc:44 and 45 have base-main base images for now
+
+
 ## Install by bootc switch (on an atomic desktop)
 * bootc switch <image-url>
 ```sh
