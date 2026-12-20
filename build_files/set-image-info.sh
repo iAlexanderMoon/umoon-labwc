@@ -5,7 +5,7 @@ echo "::group:: ===$(basename "$0")==="
 set -ouex pipefail
 
 BASE_IMAGE_NAME="silverblue"
-FEDORA_MAJOR_VERSION="44"
+FEDORA_MAJOR_VERSION="45"
 IMAGE_VENDOR="ialexandermoon"
 IMAGE_NAME="umoon-labwc"
 IMAGE_PRETTY_NAME="umoon-labwc"
